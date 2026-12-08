@@ -1,7 +1,7 @@
 services:
 
   db:
-    image: postgres:18
+    image: postgres:19
     restart: always
     # Every service carries a memory cap, so that on a host shared with other
     # stacks the kernel's OOM killer takes the container that misbehaved
